@@ -13,11 +13,12 @@ Ask in plain words, and your assistant picks the tool:
 - "Verify the newest graded book and tell me what the timestamp proves."
 - "What is the hit rate across every graded book?"
 - "Show me every graded book that included Apple."
+- "What is Timefire's record on Apple?"
 - "Show me the equal-weighted portfolio value against RSP."
 
 ## What's inside
 
-The plugin holds one thing: a connection to Timefire's hosted server at `https://api.timefire.ai/mcp/`. It has 12 read-only tools, listed at [timefire.ai/developers/tools](https://timefire.ai/developers/tools/). To connect without the plugin, see [client setup](https://timefire.ai/developers/mcp/).
+The plugin holds one thing: a connection to Timefire's hosted server at `https://api.timefire.ai/mcp/`. Every tool is read-only, and they are listed at [timefire.ai/developers/tools](https://timefire.ai/developers/tools/). To connect without the plugin, see [client setup](https://timefire.ai/developers/mcp/).
 
 ## Data
 
@@ -25,4 +26,4 @@ The plugin runs nothing on your machine. When your assistant uses a tool, it sen
 
 ## Support
 
-Email hello@timefire.ai.
+Email dev@timefire.ai.
